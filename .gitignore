@@ -8,7 +8,6 @@
 #/company/*/backup
 # /company/*/reporting
 # /company/*/images
-/.vscode
 /install
 /install123
 /modules/_cache
@@ -70,6 +69,7 @@ modules/repgen/repgen_test_sel.php
 sqltools_20220210084255_9716.log
 sqltools_20220223085737_6424.log
 README.md
-.vscode/settings.json
 .tmp.driveupload
 /modules/api/vendor
+config.bat
+node_modules
